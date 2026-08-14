@@ -1,35 +1,27 @@
-<h1 align="left">Olá 👋 Tudo bem?</h1>
+# Kelvyn Morais Brito — Desenvolvedor de Web Apps
 
-###
+Olá! Sou Kelvyn (kelvyn-vibecode) — desenvolvo aplicações web e landing pages que ajudam empresas e profissionais a converter visitantes em clientes.
 
-<p align="left">Meu nome é Kelvyn e eu sou um programador do Brasil</p>
+Principais serviços
 
-###
+- Desenvolvimento de Web Apps (React, Next.js, Vue)
+- Landing pages e páginas de produto com foco em conversão
+- Integração de APIs, autenticação e painéis administrativos
+- Performance, SEO básico e acessibilidade
 
-<h2 align="left">Sobre mim</h2>
+Portfólio (exemplos)
 
-###
+- Landing Page — Design responsivo e otimização de conversão
+- Web App — Cadastro de usuários e painel administrativo
+- Integração — APIs externas e automações
 
-<p align="left">✨ Criando bugs desde 2025<br>📚 Atualmente estou aprendendo: IA<br>🎯 Objetivos: ajudar o mundo com minhas habilidades.<br>🎲 Curiosidade: não gosto de café</p>
+Contato
 
-###
+E-mail: kelvynmoraisbrito@gmail.com
+GitHub: https://github.com/kelvyn-vibecode
 
-<h2 align="left">Eu codifico com</h2>
+Quer começar um projeto? Envie um e‑mail com uma breve descrição do que precisa — respondo rapidinho e envio proposta.
 
-###
+---
 
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40" alt="javascript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="40" alt="typescript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="40" alt="react logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" height="40" alt="nextjs logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="40" alt="nodejs logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original-wordmark.svg" height="40" alt="tailwindcss logo"  />
-</div>
-
-###
+Pequena nota para clientes: trabalho com entregas rápidas e código limpo, com foco em resultados mensuráveis (mais visitas, melhores conversões, menos bugs). Vamos conversar!
